@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tendercare-medical-lab.vercel.app/sitemap.xml
